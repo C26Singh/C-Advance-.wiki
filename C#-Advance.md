@@ -6,5 +6,6 @@ download sqlite browser from here:https://sqlitebrowser.org/dl/
 
 Covariance and Contravariance:https://github.com/GavinLonDigital/CovarianceAndContravarianceDelegateExample
 FuncActionAndPredicateExample:https://github.com/GavinLonDigital/FuncActionPredicateExamples
+Delegate in Async operation callback: https://learn.microsoft.com/en-us/dotnet/api/system.asynccallback?view=net-8.0
 
 
