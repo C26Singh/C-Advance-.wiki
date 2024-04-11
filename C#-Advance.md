@@ -9,7 +9,11 @@ FuncActionAndPredicateExample:https://github.com/GavinLonDigital/FuncActionPredi
 Delegate in Async operation callback: https://learn.microsoft.com/en-us/dotnet/api/system.asynccallback?view=net-8.0
 
 Event:https://github.com/GavinLonDigital/ThermostatEventsApp
+
 UWP:https://github.com/GavinLonDigital/EmployeeUWPApp 
+
+Observer design pattern in C#:https://github.com/GavinLonDigital/BuildingSurveillanceSystemApplication
+
 
 
 
