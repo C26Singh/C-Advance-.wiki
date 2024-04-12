@@ -16,6 +16,9 @@ Observer design pattern in C#:https://github.com/GavinLonDigital/BuildingSurveil
 Basic Generics:https://github.com/GavinLonDigital/GenericsBasics  
 Factory pattern in Generics:https://github.com/GavinLonDigital/DigitalProductInventoryApplication '
 Async operation:  https://github.com/GavinLonDigital/TestTimeConsumingOperationWebAPI
+Async UI:https://github.com/GavinLonDigital/TestClientAsyncUWP
+
+
 
 
  
