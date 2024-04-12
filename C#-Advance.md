@@ -16,6 +16,7 @@ Observer design pattern in C#:https://github.com/GavinLonDigital/BuildingSurveil
 Basic Generics:https://github.com/GavinLonDigital/GenericsBasics
 
 Generics constants:https://github.com/GavinLonDigital/GenericBubbleSortApplication
+Generic Delegate evens:https://github.com/GavinLonDigital/HardwareWarehouseManagementSystem
 
 
 
