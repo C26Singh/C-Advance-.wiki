@@ -27,6 +27,10 @@ Generics constants:https://github.com/GavinLonDigital/GenericBubbleSortApplicati
 Generic Delegate evens:https://github.com/GavinLonDigital/HardwareWarehouseManagementSystem
 
 
+Linq:https://github.com/GavinLonDigital/ThePretendCompanyApplication
+
+
+
 
 
 
