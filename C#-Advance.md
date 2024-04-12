@@ -15,7 +15,20 @@ UWP:https://github.com/GavinLonDigital/EmployeeUWPApp
 Observer design pattern in C#:https://github.com/GavinLonDigital/BuildingSurveillanceSystemApplication
 Basic Generics:https://github.com/GavinLonDigital/GenericsBasics  
 Factory pattern in Generics:https://github.com/GavinLonDigital/DigitalProductInventoryApplication '
-Async operation:  https://github.com/GavinLonDigital/TestTimeConsumingOperationWebAPI
+IO Async operation:  https://github.com/GavinLonDigital/TestTimeConsumingOperationWebAPI
+CPU Asybc op:https://github.com/GavinLonDigital/FinancialTradingPlatformApplication
+
+Best practices for asynchronous programming
+CPU-bound task vs Io bound task
+https://github.com/GavinLonDigital/FinancialTradingPlatformUWP
+
+
+
+
+
+
+
+
 Async UI:https://github.com/GavinLonDigital/TestClientAsyncUWP
 
 
