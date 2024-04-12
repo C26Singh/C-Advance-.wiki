@@ -21,25 +21,8 @@ CPU Asybc op:https://github.com/GavinLonDigital/FinancialTradingPlatformApplicat
 Best practices for asynchronous programming
 CPU-bound task vs Io bound task
 https://github.com/GavinLonDigital/FinancialTradingPlatformUWP
-
-
-
-
-
-
-
-
-Async UI:https://github.com/GavinLonDigital/TestClientAsyncUWP
-
-
-
-
- 
-
-
-
-
-
+Cancel asyc task:Async UI:https://github.com/GavinLonDigital/TestClientAsyncUWP
+https://github.com/GavinLonDigital/CancelDownloadAsyncOperationsUWP
 Generics constants:https://github.com/GavinLonDigital/GenericBubbleSortApplication  
 Generic Delegate evens:https://github.com/GavinLonDigital/HardwareWarehouseManagementSystem
 
